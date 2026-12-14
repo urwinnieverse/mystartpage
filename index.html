@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Start page</title>
+		<link rel="stylesheet" href="style.css" />
+		<script src="script.js" type="module" ></script>
+	</head>
+
+	<body>
+		<header>
+			<div class="header-component" id="section_1">
+				<h2 id="mod">Modes</h2>
+			</div>
+			<div class="header-component" id="modess">
+				<h3 class="modes">uni</h3>
+				<h3 class="modes">coding</h3>
+				<h3 class="modes">entertainment</h3>
+			</div>
+		</header>
+
+		<div id="main">
+			<div id="upper-section">
+				<div id="greeting-name">
+					<h1 id="greeting">Hello,</h1>
+					<h1 id="me">Atheer</h1>
+				</div>
+				<div id="faqq">
+					<h1 id="fac">Fact of the day</h1>
+					<p id="faq">The first computer "bug" came from a literal insect</p>
+				</div>
+			</div>
+
+			<div id="search-section">
+				<form
+					action="https://www.google.com/search"
+					method="GET"
+					class="search-form"
+					style="width: 90%"
+				>
+					<input
+						id="search"
+						type="text"
+						placeholder="google search"
+						name="q"
+						autocomplete="off"
+						autofocus
+						required
+					/>
+				</form>
+			</div>
+
+			<div id="lower-section">
+				<img
+					id="add-trigger"
+					class="icons"
+					src="add.svg"
+					onclick="showPopup('add')"
+				/>
+			</div>
+		</div>
+		<!--main-->
+
+		<!--add-->
+		<div id="add" class="popup">
+			<div class="popup-content">
+				<span class="close-btn" onclick="closePopup('add')">&times;</span>
+				<div id="add-upsect">
+					<div id="add-rightsection" class="popup-component">
+						<div id="options-section">
+							<button
+								class="options"
+								id="shapess"
+								onclick="showPopup('shapes')"
+							></button>
+							<button
+								class="options"
+								id="facess"
+								onclick="showPopup('faces')"
+							></button>
+						</div>
+					</div>
+					<div id="add-leftsection" class="popup-component">
+						<div id="info">
+							<div class="info-data">
+								<label for="">name</label>
+								<input type="text" class="add-info" id="name" />
+							</div>
+							<div class="info-data">
+								<label for="">url</label>
+								<input type="text" class="add-info" id="url" />
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="col-add">
+					<button id="color-butt" onclick="showPopup('colors')">color</button>
+					<button id="add-butt">Add!</button>
+				</div>
+			</div>
+		</div>
+
+		<!--edit-->
+		<div id="edit" class="popup">
+			<div class="popup-content">
+				<span class="close-btn" onclick="closePopup('edit')">&times;</span>
+				<div id="edit-upsect">
+					<div id="edit-rightsection" class="popup-component">
+						<div id="options-section-edit">
+							<button
+								class="options"
+								id="shapess-edit"
+								onclick="showPopup('shapes')"
+							></button>
+							<button
+								class="options"
+								id="facess-edit"
+								onclick="showPopup('faces')"
+							></button>
+						</div>
+					</div>
+					<div id="add-leftsection" class="popup-component">
+						<div id="info-edit">
+							<div class="info-data">
+								<label for="">name</label>
+								<input type="text" class="add-info" id="name-edit" />
+							</div>
+							<div class="info-data">
+								<label for="">url</label>
+								<input type="text" class="add-info" id="url-edit" />
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="col-edit">
+					<button id="color-butt-edit" onclick="showPopup('colors')">
+						color
+					</button>
+					<button id="edit-butt">edit!</button>
+					<button id="delete-butt">delete</button>
+				</div>
+			</div>
+		</div>
+
+		<!--faces-->
+		<div id="faces" class="popup">
+			<div class="popup-content">
+				<span class="close-btn" onclick="closePopup('faces')">&times;</span>
+				<div id="row1">
+					<div class="fcs-butts">
+						<button class="fcs-options" id="ok"></button><label>ok</label>
+					</div>
+					<div class="fcs-butts">
+						<button class="fcs-options" id="smiley"></button>
+						<label>smiley</label>
+					</div>
+					<div class="fcs-butts">
+						<button class="fcs-options" id="sad"></button><label>sad</label>
+					</div>
+				</div>
+				<div id="row2">
+					<div class="fcs-butts">
+						<button class="fcs-options" id="relaxed"></button
+						><label>relaxed</label>
+					</div>
+					<div class="fcs-butts">
+						<button class="fcs-options" id="stressed"></button
+						><label>stressed</label>
+					</div>
+					<div class="fcs-butts">
+						<button class="fcs-options" id="wink"></button><label>wink</label>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!--shapes-->
+		<div id="shapes" class="popup">
+			<div class="popup-content">
+				<span class="close-btn" onclick="closePopup('shapes')">&times;</span>
+				<div id="row1">
+					<div class="shps-butts">
+						<button class="shps-options" id="star"></button><label>star</label>
+					</div>
+					<div class="shps-butts">
+						<button class="shps-options" id="circle"></button
+						><label>circle</label>
+					</div>
+					<div class="shps-butts">
+						<button class="shps-options" id="square"></button
+						><label>square</label>
+					</div>
+				</div>
+				<div id="row2">
+					<div class="shps-butts">
+						<button class="shps-options" id="diamond"></button
+						><label>diamond</label>
+					</div>
+					<div class="shps-butts">
+						<button class="shps-options" id="flower"></button
+						><label>flower</label>
+					</div>
+					<div class="shps-butts">
+						<button class="shps-options" id="polygon"></button
+						><label>polygon</label>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!--colors-->
+		<div id="colors" class="popup">
+			<div class="popup-content">
+				<span class="close-btn" onclick="closePopup('colors')">&times;</span>
+				<div id="colors-butts">
+					<div class="clrs-butts">
+						<button class="clr-options" id="pink"></button><label>pink</label>
+					</div>
+					<div class="clrs-butts">
+						<button class="clr-options" id="blue"></button><label>blue</label>
+					</div>
+					<div class="clrs-butts">
+						<button class="clr-options" id="green"></button><label>green</label>
+					</div>
+					<div class="clrs-butts">
+						<button class="clr-options" id="yellow"></button
+						><label>yellow</label>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
