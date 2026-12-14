@@ -539,8 +539,8 @@ button:hover {
 	font-family: jua;
 }
 #lower-section {
-	width: 95%
-	height: 40rem;
+	width: 100%
+	height: auto;
 }
 .icons{
 	width: 60px;
