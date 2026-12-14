@@ -486,7 +486,7 @@ button:hover {
 	align-items: center;
 	justify-content: space-around;
 	position: fixed;
-	font-size: 0.65rem;
+	font-size: 0.75rem;
 	margin-top: 5%;
 	top: 0px;
 	z-index: 1000;
@@ -497,7 +497,7 @@ button:hover {
 	width:20%;
 }
 #modess{
-	width:70%;
+	width:75%;
 }
 	#main {
 		width: 100%;
