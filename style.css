@@ -486,7 +486,7 @@ button:hover {
 	align-items: center;
 	justify-content: space-around;
 	position: fixed;
-	font-size: 0.85rem;
+	font-size: 0.75rem;
 	margin-top: 5%;
 	top: 0px;
 	z-index: 1000;
