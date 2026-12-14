@@ -486,7 +486,7 @@ button:hover {
 	align-items: center;
 	justify-content: space-around;
 	position: fixed;
-	font-size: 0.7rem;
+	font-size: 0.65rem;
 	margin-top: 5%;
 	top: 0px;
 	z-index: 1000;
@@ -494,7 +494,7 @@ button:hover {
 }
 
 #section_1 {
-	width:25%;
+	width:20%;
 }
 #modess{
 	width:70%;
@@ -538,7 +538,9 @@ button:hover {
 	font-size: 0.9rem;
 	font-family: jua;
 }
-
+#lower-section {
+	width: 90%
+}
 .icons{
 	width: 60px;
 	height: 60px;
